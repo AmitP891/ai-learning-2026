@@ -38,3 +38,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - All four pass on at least 2 of 3 episodes → go comic-only: Saturday episode, one midweek teaser Short, a monthly "how I made it". Ask Bit and Bit Levels become occasional.
 - Engagement passes but credits don't → comic every 2 weeks, keep Ask Bit in between.
 - Fails → keep the comic as one format among the others and put the effort back into what did drive follows.
+- Comic Ep 1 early numbers (Sat 28 Nov 20:35): TikTok 88 views (2.5 h, posted 18:00); Instagram 58 (11.5 h, posted 09:00); YouTube 3 (11.5 h, posted 09:00). For comparison, Ask Bit ep 2 at 14 h: TikTok 125, Instagram 97, YouTube 11.
