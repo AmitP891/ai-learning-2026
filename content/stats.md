@@ -6,6 +6,7 @@ Reviewed every Sunday. YouTube Analytics lags ~2 days, so YT per-video figures c
 |---|---|---|---|---|---|---|---|---|
 | 15 Nov 2026 | 4,000 | 11 | 0 (7 are our pinned ones) | 17 | 142 | 284 | 1,695 | 9 |
 | 22 Nov 2026 | 4,500 | 12 | 3 (Ask Bit ep1, Grok vs Fable, comic teaser) | — | 144 | 292 | 1,821 (30 d); 490 (7 d) | 10 |
+| 29 Nov 2026 | 4,900 | 12 | — | — | 147 | 300 | 1,463 (window to confirm) | 10 |
 
 ## 15 Nov 2026 notes
 - Shorts carry YouTube: 3,915 of the 28-day views; long-forms 12 in total, none from search/browse/suggested.
@@ -39,3 +40,10 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Engagement passes but credits don't → comic every 2 weeks, keep Ask Bit in between.
 - Fails → keep the comic as one format among the others and put the effort back into what did drive follows.
 - Comic Ep 1 early numbers (Sat 28 Nov 20:35): TikTok 88 views (2.5 h, posted 18:00); Instagram 58 (11.5 h, posted 09:00); YouTube 3 (11.5 h, posted 09:00). For comparison, Ask Bit ep 2 at 14 h: TikTok 125, Instagram 97, YouTube 11.
+
+## 29 Nov 2026 notes
+- Flat week for followers: YT subs 12 (+0), TikTok 147 (+3), IG 10 (+0). YT 28-day views up 400 to 4,900.
+- TikTok weekly views 432 (22-28 Nov) vs 739 (14-20 Nov). Only 2 TikTok posts got a full week (Ask Bit ep 2, Bit Level 3); comic Ep 1 posted Sat 18:00, so barely counted.
+- IG 1,463 vs 1,821 last week: probably 30-day, so down; confirm the window next week.
+- 79 Skills: thumbnail swap lifted it from ~97 to 254 views; CTR peaked ~4%.
+- New this week: comic Ep 1 (Sat), Bit Pet long-form + Short (Sun). Next week shows whether the comic moves follows.
