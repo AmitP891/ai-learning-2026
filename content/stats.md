@@ -41,6 +41,7 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Fails → keep the comic as one format among the others and put the effort back into what did drive follows.
 - Comic Ep 1 early numbers (Sat 28 Nov 20:35): TikTok 88 views (2.5 h, posted 18:00); Instagram 58 (11.5 h, posted 09:00); YouTube 3 (11.5 h, posted 09:00). For comparison, Ask Bit ep 2 at 14 h: TikTok 125, Instagram 97, YouTube 11.
 - Comic Ep 1 YouTube at 48 h (Studio, 30 Nov): 3 views (Studio's typical for this point: 27), 0 subs, 1 comment (our pinned one). Too few views for retention data. TikTok/Instagram 48 h numbers to come from Amit.
+- Comic Ep 1 at ~48 h (Mon 30 Nov 17:30): TikTok 151 views, Instagram 67, YouTube 3. Watch %, comments and new follows still needed for the gates.
 
 ## 29 Nov 2026 notes
 - Flat week for followers: YT subs 12 (+0), TikTok 147 (+3), IG 10 (+0). YT 28-day views up 400 to 4,900.
