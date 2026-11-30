@@ -40,6 +40,7 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Engagement passes but credits don't → comic every 2 weeks, keep Ask Bit in between.
 - Fails → keep the comic as one format among the others and put the effort back into what did drive follows.
 - Comic Ep 1 early numbers (Sat 28 Nov 20:35): TikTok 88 views (2.5 h, posted 18:00); Instagram 58 (11.5 h, posted 09:00); YouTube 3 (11.5 h, posted 09:00). For comparison, Ask Bit ep 2 at 14 h: TikTok 125, Instagram 97, YouTube 11.
+- Comic Ep 1 YouTube at 48 h (Studio, 30 Nov): 3 views (Studio's typical for this point: 27), 0 subs, 1 comment (our pinned one). Too few views for retention data. TikTok/Instagram 48 h numbers to come from Amit.
 
 ## 29 Nov 2026 notes
 - Flat week for followers: YT subs 12 (+0), TikTok 147 (+3), IG 10 (+0). YT 28-day views up 400 to 4,900.
@@ -47,3 +48,10 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - IG 1,463 vs 1,821 last week: probably 30-day, so down; confirm the window next week.
 - 79 Skills: thumbnail swap lifted it from ~97 to 254 views; CTR peaked ~4%.
 - New this week: comic Ep 1 (Sat), Bit Pet long-form + Short (Sun). Next week shows whether the comic moves follows.
+
+## 30 Nov 2026: channel fixes (from the Grok audit)
+- Subscribe line with ?sub_confirmation=1 added to all 7 long-form descriptions + the Boss Fight Short.
+- Boss Fight Short: "Coming 2027" replaced with a link to the long-form; pinned comment edited to add the link.
+- End screens: 79 Skills -> Bit Pet; Boss Fight -> Bit Pet; It Reviewed Me -> best for viewer; trailer -> 79 Skills; Bit vs Prof Vague (private) -> best for viewer. Faceless already had one.
+- Bit Pet comment pinned. Channel trailer -> 79 Skills. About rewritten (comic first). Links added: GitHub, TikTok, Instagram. Popular videos shelf added (bottom of Home; drag up by hand). Ask Bit ep 2 added to Ask Bit playlist.
+- Still for Amit: remove trailing space from channel name; drag Popular videos shelf up.
