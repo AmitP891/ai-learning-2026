@@ -31,7 +31,7 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 
 | Gate | Pass if | Ep 1 (28 Nov) | Ep 2 (5 Dec) | Ep 3 (12 Dec) |
 |---|---|---|---|---|
-| Holds viewers | average % watched ≥ 60% | | | |
+| Holds viewers | average % watched ≥ 60% | ✗ TikTok 2.0 s of 51 s (~4%), 0.58% watched to the end | | |
 | Gets talked about | ≥ 3 comments per 100 views | | | |
 | Drives follows | new followers per episode > the best Bit Level / Ask Bit Short of the same week | | | |
 | Affordable | Runway credits cover ~4 episodes a month (~1,100 credits) on the current plan | | | |
@@ -42,6 +42,7 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Comic Ep 1 early numbers (Sat 28 Nov 20:35): TikTok 88 views (2.5 h, posted 18:00); Instagram 58 (11.5 h, posted 09:00); YouTube 3 (11.5 h, posted 09:00). For comparison, Ask Bit ep 2 at 14 h: TikTok 125, Instagram 97, YouTube 11.
 - Comic Ep 1 YouTube at 48 h (Studio, 30 Nov): 3 views (Studio's typical for this point: 27), 0 subs, 1 comment (our pinned one). Too few views for retention data. TikTok/Instagram 48 h numbers to come from Amit.
 - Comic Ep 1 at ~48 h (Mon 30 Nov 17:30): TikTok 151 views, Instagram 67, YouTube 3. Watch %, comments and new follows still needed for the gates.
+- Ep 1 TikTok retention: total play 5m 35s, average watch 2.0 s (of 51 s), 0.58% full. Cause: first 2 s are a static panel letterboxed with blur bars, then a title card at ~2 s. People decide in that window. Fix for Ep 2+: open on motion, a spoken line at 0 s, hook text, no title card before ~6 s.
 
 ## 29 Nov 2026 notes
 - Flat week for followers: YT subs 12 (+0), TikTok 147 (+3), IG 10 (+0). YT 28-day views up 400 to 4,900.
