@@ -54,4 +54,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Boss Fight Short: "Coming 2027" replaced with a link to the long-form; pinned comment edited to add the link.
 - End screens: 79 Skills -> Bit Pet; Boss Fight -> Bit Pet; It Reviewed Me -> best for viewer; trailer -> 79 Skills; Bit vs Prof Vague (private) -> best for viewer. Faceless already had one.
 - Bit Pet comment pinned. Channel trailer -> 79 Skills. About rewritten (comic first). Links added: GitHub, TikTok, Instagram. Popular videos shelf added (bottom of Home; drag up by hand). Ask Bit ep 2 added to Ask Bit playlist.
-- Still for Amit: remove trailing space from channel name; drag Popular videos shelf up.
+- Later on 30 Nov: channel name trailing space removed; Popular videos shelf moved to the top of Home; video language set to English (UK) on all 33 videos + upload defaults (turns on auto-captions); new 3D Bit profile picture and banner (content/channel/).
