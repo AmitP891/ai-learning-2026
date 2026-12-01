@@ -51,6 +51,21 @@ def burst_png(text, path, cy=1300):
     stroked(d, (W / 2, cy + 65), "DEPLOYING!", B(132), (0, 200, 255), 7)
     im.save(path)
 
+def label_png(path):
+    """Small corner series label: tells returning viewers what this is without a 'show is starting' title card."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([40, 60, 470, 140], 24, fill=(255, 79, 163, 235), outline=(0, 0, 0, 255), width=5)
+    d.text((255, 100), "BUG PATROL · EP 3", font=B(54), fill=(255, 255, 255), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    im.save(path)
+
+def hook_png(path):
+    """Hook text on frame one (Ep 1 lost viewers in the first 2 s)."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for txt, y, col in (("HE WALKS", 1250, (255, 225, 77)), ("THROUGH WALLS.", 1410, (0, 230, 255))):
+        d.text((W / 2 + 8, y + 10), txt, font=B(150), fill=(0, 0, 0, 200), anchor="mm", stroke_width=12, stroke_fill=(0, 0, 0, 200))
+        d.text((W / 2, y), txt, font=B(150), fill=col, anchor="mm", stroke_width=12, stroke_fill=(20, 10, 40))
+    im.save(path)
+
 def title_png(path):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for dy, col in ((14, (255, 225, 77)), (0, (255, 79, 163))):
@@ -198,7 +213,7 @@ def endcard_png(path):
     bg.convert("RGB").save(path)
 
 def video():
-    title_png(f"{TMP}/title.png"); morning_png(f"{TMP}/morning.png"); scores_png(f"{TMP}/scores.png"); endcard_png(f"{TMP}/end.png")
+    title_png(f"{TMP}/title.png"); label_png(f"{TMP}/label.png"); hook_png(f"{TMP}/hook.png"); morning_png(f"{TMP}/morning.png"); scores_png(f"{TMP}/scores.png"); endcard_png(f"{TMP}/end.png")
     stamp_png(f"{TMP}/patched.png", "PATCHED", "WALLS: SOLID")
     ins, fc = [], []
     for i, (c, dur) in enumerate(CLIPS_T):
@@ -211,7 +226,7 @@ def video():
     ins += ["-loop", "1", "-t", str(END_LEN), "-i", f"{TMP}/end.png"]
     fc.append(f"[{n}:v]fps=30,scale={W}:{H},setsar=1,trim=duration={END_LEN},fade=in:st=0:d=0.25[c{n}]")
     fc.append("".join(f"[c{i}]" for i in range(n + 1)) + f"concat=n={n + 1}:v=1:a=0[base]")
-    items = [(f"{TMP}/title.png", 2.1, P["02"]), (f"{TMP}/morning.png", P["02"], P["02"] + 1.6), (f"{TMP}/scores.png", P["02"] + 0.4, P["03"] - 0.1)]
+    items = [(f"{TMP}/hook.png", 0.0, 2.6), (f"{TMP}/label.png", 0.0, P["02"]), (f"{TMP}/morning.png", P["02"], P["02"] + 1.6), (f"{TMP}/scores.png", P["02"] + 0.4, P["03"] - 0.1)]
     for j, (src, s, e, text, sty) in enumerate(CAPS):
         p = f"{TMP}/cap{j}.png"; (narration_png if sty == "n" else villain_png)(text, p)
         t0 = at(src, s); nxt = at(CAPS[j + 1][0], CAPS[j + 1][1]) if j + 1 < len(CAPS) else 99
