@@ -59,3 +59,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Later on 30 Nov: channel name trailing space removed; Popular videos shelf moved to the top of Home; video language set to English (UK) on all 33 videos + upload defaults (turns on auto-captions); new 3D Bit profile picture and banner (content/channel/).
 - Done 30 Nov 17:30: "Best of Bit" playlist (top 8 Shorts by views, sorted most popular) added as the second Home shelf; Boss Fight long-form end screen now points to 79 Skills.
 - Bit Pet long-form (QFJuC74mIQw): 23 views at ~37 h (Mon 30 Nov 22:35); first viewer comment ("So you made a tamagotchi. Cute!"). Boss Fight had 12 at 5 days; 79 Skills ~30 at day 2.
+- 1 Dec 17:00: Amit approved Ep 2 v2 and Ep 3 v2, and deleting the old scheduled YouTube uploads (YDM-7TwqhI8, xWmjhQoyPus) to replace them (same titles/descriptions/playlist, Sat 18:00). To do at next desk session, before Sat 5 Dec.
