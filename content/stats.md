@@ -62,3 +62,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - 1 Dec 17:00: Amit approved Ep 2 v2 and Ep 3 v2, and deleting the old scheduled YouTube uploads (YDM-7TwqhI8, xWmjhQoyPus) to replace them (same titles/descriptions/playlist, Sat 18:00). Done 1 Dec: v2 uploaded and scheduled Sat 18:00 (Ep 2 rfJ9OxRqDkc for 5 Dec, Ep 3 EnvYyb1P9HY for 12 Dec), same copy/tags/playlist, related video = Ep 1 (scheduled videos can't be picked yet); old uploads deleted.
 - 2 Dec 18:35: Bit Pet long-form 50 views (~3 days). Ep 1 YouTube still 3 views (TikTok 151, Instagram 67 at 48h).
 - 2 Dec: Ep 1 v2 re-cut (content/videos/2026-11-28-bug-patrol-ep1-v2.mp4) because YouTube Ep 1 stalled at 3 views.
+- 2 Dec 19:00: Ep 1 v2 published on YouTube (r98HSU9203U), same copy/tags/playlist, related = 79 Skills. Old Ep 1 (XTz2gJ0AIbA, 3 views) set to Private. Ep 2 and Ep 3 related video now = new Ep 1. TikTok/Instagram Ep 1 left as is.
