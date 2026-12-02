@@ -60,3 +60,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - Done 30 Nov 17:30: "Best of Bit" playlist (top 8 Shorts by views, sorted most popular) added as the second Home shelf; Boss Fight long-form end screen now points to 79 Skills.
 - Bit Pet long-form (QFJuC74mIQw): 23 views at ~37 h (Mon 30 Nov 22:35); first viewer comment ("So you made a tamagotchi. Cute!"). Boss Fight had 12 at 5 days; 79 Skills ~30 at day 2.
 - 1 Dec 17:00: Amit approved Ep 2 v2 and Ep 3 v2, and deleting the old scheduled YouTube uploads (YDM-7TwqhI8, xWmjhQoyPus) to replace them (same titles/descriptions/playlist, Sat 18:00). Done 1 Dec: v2 uploaded and scheduled Sat 18:00 (Ep 2 rfJ9OxRqDkc for 5 Dec, Ep 3 EnvYyb1P9HY for 12 Dec), same copy/tags/playlist, related video = Ep 1 (scheduled videos can't be picked yet); old uploads deleted.
+- 2 Dec 18:35: Bit Pet long-form 50 views (~3 days). Ep 1 YouTube still 3 views (TikTok 151, Instagram 67 at 48h).
