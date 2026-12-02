@@ -11,3 +11,5 @@ Every episode from Ep 2 on follows these rules:
 
 Ep 2 v2: fight flash-forward (2.6 s) added in front; title card now at 5.7 s.
 Ep 3 v2: hook text 0–2.6 s, corner label replaces the title card.
+Ep 1 v2 (2 Dec): leap flash-forward from the raw clip (no speech burst) with hook "WHO SENT THE BUGS?" 0–2.65 s,
+old letterboxed cold open and title card dropped, push-in on Neon City, corner label to 12 s. 50.2 s, −13.9 LUFS.
