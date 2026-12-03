@@ -76,3 +76,7 @@ Every piece of content published during the sprint, linked to the week and code 
 | 29 Nov 2026 | 4 | [TikTok](https://vm.tiktok.com/ZN8HpV82A/) | Bit Pet Short: I left my AI-built pet alone for 24 hours ([video](videos/2026-11-29-bit-pet-short.mp4), [copy](scripts/2026-11-29-bit-pet-short-copy.md)) | posted Sun 12:12 (not scheduled) |
 | 29 Nov 2026 | 4 | [Instagram Reels](https://www.instagram.com/reel/DgUyuO4ioFn/) | Bit Pet Short: I left my AI-built pet alone for 24 hours ([video](videos/2026-11-29-bit-pet-short.mp4), [copy](scripts/2026-11-29-bit-pet-short-copy.md)) | posted Sun 12:12 (not scheduled) |
 | 5 Dec 2026 | 5 | [YouTube Shorts](https://youtube.com/shorts/rfJ9OxRqDkc) | Bit: Bug Patrol Ep 2: Swarm City ([video](videos/2026-12-05-bug-patrol-ep2-v2.mp4), v2 re-cut with cold hook, [copy](scripts/2026-12-05-bug-patrol-ep2-upload-copy.md)) | scheduled Sat 18:00 on all three (moved back from 09:00 on 28 Nov; Amit reverting Instagram) |
+
+| 2026-12-07 | YouTube Shorts | Can Claude make a boss fight? (https://youtube.com/shorts/oTYkvuqbrk8) |
+| 2026-12-10 | YouTube Shorts | Grok's game looked perfect until I opened the code (https://youtube.com/shorts/8OMT7tf50yc) |
+| 2026-12-14 | YouTube Shorts | I can't draw, so I described my robot to Claude (https://youtube.com/shorts/aHLQLpccRqE) |

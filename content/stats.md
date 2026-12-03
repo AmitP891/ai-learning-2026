@@ -66,3 +66,6 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - 2 Dec 19:30: Bit Pet long-form (QFJuC74mIQw), YouTube Analytics API 29 Nov–2 Dec (lags ~2 days: 12 of ~50 views counted): related-video link 8 views (avg 69 s, 36%), channel page 2, search 1, other 1. Overall avg 52 s (27% of 3:13), 0 subs, 1 comment. Impressions CTR not in the API: read it in Studio next desk session.
 - 2 Dec: Ep 4 & Ep 5 storyboards, Runway prompts, voice lines and upload copy drafted (Claude Doc "Bit: Bug Patrol, Ep 4 & Ep 5 storyboards").
 - 3 Dec 11:29: Ep 1 v2 (r98HSU9203U) at 4 views ~16 h after publishing.
+- 3 Dec 16:20: "Can Claude…?" Shorts scheduled 18:00: #1 boss fight oTYkvuqbrk8 (Mon 7 Dec, related = boss long-form), #2 Grok cheat 8OMT7tf50yc (Thu 10 Dec, related = Grok vs Fable), #3 I can't draw aHLQLpccRqE (Mon 14 Dec, related = Bit Pet).
+- 3 Dec Studio: Ep 1 v2 (r98HSU9203U) 6 views since published, 0 from the Shorts feed (channel pages 75%, search 25%); How viewers engaged: 0% stayed / 100% swiped (tiny sample).
+- 3 Dec Studio: Bit Pet long-form (QFJuC74mIQw) 1.1k impressions, thumbnail CTR 1.2-1.3%, 50 views, avg view 1:10, traffic 70% browse, 16% suggested (next to Roblox / Claude Code game videos), 2% search ("free opus 5.5").
