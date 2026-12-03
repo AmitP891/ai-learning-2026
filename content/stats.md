@@ -69,3 +69,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - 3 Dec 16:20: "Can Claude…?" Shorts scheduled 18:00: #1 boss fight oTYkvuqbrk8 (Mon 7 Dec, related = boss long-form), #2 Grok cheat 8OMT7tf50yc (Thu 10 Dec, related = Grok vs Fable), #3 I can't draw aHLQLpccRqE (Mon 14 Dec, related = Bit Pet).
 - 3 Dec Studio: Ep 1 v2 (r98HSU9203U) 6 views since published, 0 from the Shorts feed (channel pages 75%, search 25%); How viewers engaged: 0% stayed / 100% swiped (tiny sample).
 - 3 Dec Studio: Bit Pet long-form (QFJuC74mIQw) 1.1k impressions, thumbnail CTR 1.2-1.3%, 50 views, avg view 1:10, traffic 70% browse, 16% suggested (next to Roblox / Claude Code game videos), 2% search ("free opus 5.5").
+- 3 Dec 16:32: Bit Pet thumbnail A/B test started (YouTube Test & compare, thumbnail only): current '1 hour → 24 hours' vs pet_A 'I ABANDONED HIM.' vs pet_B 'HE'S STILL WAITING…'. Baseline CTR 1.2-1.3%.
