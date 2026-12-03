@@ -1,32 +1,32 @@
 """Can Claude…? #1: "Can Claude make a boss fight?" (9:16, ~27 s).
 
-Cut from the boss-fight long-form (bM0CGRnKVwo) and the Bit Level 1 teaser. Voice = Amit's narration
-from the long-form; pictures = the 9:16 teaser, a rebuilt round-1 black opening and score cards.
+Story from the boss-fight long-form (bM0CGRnKVwo), pictures from the Bit Level 1 teaser, a rebuilt
+round-1 black opening and score cards. Voice = Amit's fresh ElevenLabs take of the same lines.
 
-Usage: python3 build_cc_boss_fight.py LONGFORM.mp4 TEASER_9x16.mp4 ALIGN_DIR OUT.mp4
-ALIGN_DIR holds bossA.json / bossB.json (pocketsphinx word times for the long-form windows).
+Usage: python3 build_cc_boss_fight.py VO.mp3 VO_WORDS.json TEASER_9x16.mp4 OUT.mp4
+VO_WORDS.json = pocketsphinx word times for the take (brand/shorts/align/force_align.py).
 """
 import os, sys, json, tempfile
 from PIL import ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cc_lib import *
 
-LF, TZ, AL, OUT = sys.argv[1:5]
+LF, VW, TZ, OUT = sys.argv[1:5]
 TMP = tempfile.mkdtemp(prefix="ccboss_")
-A = json.load(open(f"{AL}/bossA.json")); Bw = json.load(open(f"{AL}/bossB.json"))
+V = json.load(open(VW))
 CAP_Y = 650
 HI = {"claude", "3", "3/10", "black", "swipe", "bigger", "8", "homework", "exciting"}
 
 # line: (text, audio start, audio end, aligned words or None)
 L = {
-    1: ("This boss fight was made entirely with code.", 0.00, 2.80, A[0:8]),
-    2: ("Claude Code wrote every frame and every sound.", 5.62, 8.66, A[14:22]),
-    3: ("And then, it marked its own homework.", 8.82, 10.93, A[22:29]),
-    4: ("And its first attempt scored a three out of ten.", 11.70, 14.10, A[29:39]),
-    5: ("And the hook? Three,", 149.80, 151.30, Bw[10:14]),
-    6: ("because the first two seconds were a black screen, and on shorts, that's exactly when people swipe away.", 151.70, 157.05, Bw[14:32]),
-    7: ("Open on the most exciting moment. Make Bit bigger.", 159.92, 163.90, Bw[41:50]),
-    8: ("The hook went from three to eight.", 181.78, 183.75, None),
+    1: ("This boss fight was made entirely with code.", 0.00, 2.83, V[0:8]),
+    2: ("Claude Code wrote every frame and every sound.", 3.05, 6.00, V[8:16]),
+    3: ("And then, it marked its own homework.", 6.00, 8.46, V[16:23]),
+    4: ("And its first attempt scored a three out of ten.", 8.70, 11.39, V[23:33]),
+    5: ("And the hook? Three,", 11.55, 13.15, V[33:37]),
+    6: ("because the first two seconds were a black screen, and on shorts, that's exactly when people swipe away.", 13.15, 18.65, V[37:55]),
+    7: ("Open on the most exciting moment. Make Bit bigger.", 18.95, 22.40, V[55:64]),
+    8: ("The hook went from three to eight.", 22.60, 24.76, V[64:71]),
 }
 
 tz = lambda s, vf="scale=1080:1920": (TZ, s, vf)
@@ -96,25 +96,25 @@ swipe_png(f"{TMP}/swipe.png"); cta_png(f"{TMP}/cta.png")
 
 # ---------------------------------------------------------------- timeline
 over = []
-t1 = add(1, 2.80, video=tz(0.0), tz_audio=0.0)                      # flash: the finished fight
+t1 = add(1, 2.83, video=tz(0.0), tz_audio=0.0)                      # flash: the finished fight
 over.append((f"{TMP}/hook.png", 0.0, 2.6))
-t2 = add(2, 3.04, video=tz(4.6), tz_audio=4.6); caption_line(2, t2)
-t3 = add(3, 2.11, video=tz(7.7), tz_audio=7.7); caption_line(3, t3)
-t4 = add(4, 2.40, video=tz(9.9, DARK)); caption_line(4, t4)
-three_at = t4 + (A[35][1] - L[4][1])                                 # "three"
-over.append((f"{TMP}/s3.png", three_at, t4 + 2.40))
-t5 = add(5, 1.50, color=(0, 0, 0)); caption_line(5, t5)
-t6 = add(6, 5.35, color=(0, 0, 0)); caption_line(6, t6)
-for k in range(int((t6 + 5.35 - t5) / 0.5)):                          # blinking PRESS START, like round 1
+t2 = add(2, 2.95, video=tz(4.6), tz_audio=4.6); caption_line(2, t2)
+t3 = add(3, 2.46, video=tz(7.7), tz_audio=7.7); caption_line(3, t3)
+t4 = add(4, 2.69, video=tz(9.9, DARK)); caption_line(4, t4)
+three_at = t4 + (V[29][1] - L[4][1])                                 # "three"
+over.append((f"{TMP}/s3.png", three_at, t4 + 2.69))
+t5 = add(5, 1.60, color=(0, 0, 0)); caption_line(5, t5)
+t6 = add(6, 5.50, color=(0, 0, 0)); caption_line(6, t6)
+for k in range(int((t6 + 5.50 - t5) / 0.5)):                          # blinking PRESS START, like round 1
     over.append((f"{TMP}/ps_on.png" if k % 2 == 0 else f"{TMP}/ps_off.png", t5 + k * 0.5, t5 + (k + 1) * 0.5))
-swipe_at = t6 + (Bw[30][1] - L[6][1])
-over.append((f"{TMP}/swipe.png", swipe_at, t6 + 5.35))
+swipe_at = t6 + (V[53][1] - L[6][1])
+over.append((f"{TMP}/swipe.png", swipe_at, t6 + 5.50))
 t7 = add(7, 1.40, video=tz(0.0), tz_audio=0.0)                       # "open on the most exciting moment"
 segs[-1]["audio"][0] = (LF, L[7][1], 1.0)
-t7b = add(7, 2.58, video=tz(13.6), tz_audio=13.6, a_off=1.40)
+t7b = add(7, 2.05, video=tz(13.6), tz_audio=13.6, a_off=1.40)
 caption_line(7, t7)
-t8 = add(8, 1.97, video=tz(15.4, DARK)); caption_line(8, t8)
-over.append((f"{TMP}/s38.png", t8 + 0.2, t8 + 1.97))
+t8 = add(8, 2.16, video=tz(15.4, DARK)); caption_line(8, t8)
+over.append((f"{TMP}/s38.png", t8 + 0.2, t8 + 2.16))
 t9 = t
 segs.append({"dur": 3.6, "video": tz(16.4), "audio": [(TZ, 16.4, 0.85)]})
 over.append((f"{TMP}/cta.png", t9 + 0.3, t9 + 3.6))

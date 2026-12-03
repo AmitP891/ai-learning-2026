@@ -4,10 +4,9 @@ Rules for this strand: 25–30 s, voice from 0.0, hook text on frame one, one fa
 
 ## #1 Can Claude make a boss fight?
 
-Video: `content/videos/cc-01-can-claude-make-a-boss-fight.mp4` (26.8 s, −14 LUFS). Build: `brand/shorts/build_cc_boss_fight.py`.
-Cut from the boss-fight long-form (Amit's narration) and the Bit Level 1 teaser.
+Video: `content/videos/cc-01-can-claude-make-a-boss-fight.mp4` (27.2 s, −14 LUFS). Build: `brand/shorts/build_cc_boss_fight.py` with Amit's ElevenLabs take (3 Dec) and the Bit Level 1 teaser.
 
-**Script (all lines already recorded in the long-form):**
+**Script:**
 1. 0.0 [finished fight, hook text CAN CLAUDE MAKE A BOSS FIGHT?] "This boss fight was made entirely with code."
 2. "Claude Code wrote every frame and every sound."
 3. "And then, it marked its own homework."
@@ -29,10 +28,9 @@ Full build (and the free brief) on my channel 👇
 
 ## #2 Grok's game looked perfect until I opened the code
 
-Video: `content/videos/cc-02-grok-hid-a-cheat.mp4` (29.0 s, −13.9 LUFS). Build: `brand/shorts/build_cc_grok_cheat.py`.
-Cut from the Grok vs Claude Fable long-form (Amit's narration), with the cheat panel rebuilt so the code is readable on a phone.
+Video: `content/videos/cc-02-grok-hid-a-cheat.mp4` (28.1 s, −14 LUFS). Build: `brand/shorts/build_cc_grok_cheat.py` with Amit's ElevenLabs take (3 Dec), footage from the Grok vs Claude Fable long-form, and the cheat panel rebuilt so the code is readable on a phone.
 
-**Script (all lines already recorded):**
+**Script:**
 1. 0.0 [cheat panel, hook text IT PASSED EVERY TEST.] "Grok left a hidden test panel in the finished game."
 2. [Grok chat, GROK · 9 MINUTES] "Grok first, nine minutes from pressing send to a finished game."
 3. [tester checklist] "Second round came back clean."
@@ -52,9 +50,9 @@ Full test on my channel 👇
 **Related video:** I Gave Grok and Claude Fable 5.2 the Same Game Prompt (One Hid a Cheat)
 **TikTok/Instagram:** Grok's game passed every test… then I opened the code 👀 Full test on YouTube (link in bio). #grok #claude #vibecoding #gamedev #ai
 
-## #3 I can't draw, so I described Bit (needs a new voice take)
+## #3 I can't draw, so I described Bit
 
-No long-form says this, so it needs a new recording in your ElevenLabs voice. Check the story first: is it right that you described Bit and Claude drew the three options in `brand/bit/design-options.png`?
+Video: `content/videos/cc-03-i-cant-draw.mp4` (22.1 s, −14 LUFS). Build: `brand/shorts/build_cc_cant_draw.py` with Amit's ElevenLabs take (3 Dec).
 
 **Voice take (ElevenLabs, one take, ~22 s):**
 ```

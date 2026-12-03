@@ -1,19 +1,19 @@
 """Can Claude…? #2: "Grok's game looked perfect until I opened the code" (9:16, ~29 s).
 
-Cut from the Grok vs Claude Fable long-form (Nqyr0hdKNqY). Voice = Amit's narration from the long-form;
-pictures = crops of its footage plus a rebuilt, readable code panel.
+Story and footage from the Grok vs Claude Fable long-form (Nqyr0hdKNqY), plus a rebuilt, readable code
+panel. Voice = Amit's fresh ElevenLabs take of the same lines.
 
-Usage: python3 build_cc_grok_cheat.py LONGFORM.mp4 ALIGN_DIR OUT.mp4
-ALIGN_DIR holds grokA.json / grokB.json (pocketsphinx word times for the long-form windows).
+Usage: python3 build_cc_grok_cheat.py VO.mp3 VO_WORDS.json LONGFORM.mp4 BED.mp4 OUT.mp4
+BED = any clip whose audio makes a quiet music bed (the Bit Level 1 teaser).
 """
 import os, sys, json, tempfile
 from PIL import ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cc_lib import *
 
-LF, AL, OUT = sys.argv[1:4]
+VO, VW, LF, BED, OUT = sys.argv[1:6]
 TMP = tempfile.mkdtemp(prefix="ccgrok_")
-GA = json.load(open(f"{AL}/grokA.json")); GB = json.load(open(f"{AL}/grokB.json"))
+GA = GB = json.load(open(VW))
 CAP_Y = 300
 HI = {"grok", "hidden", "9", "clean", "impressive", "code", "clear", "lives", "time", "tester", "shortcut", "tested"}
 RED = (255, 70, 90)
@@ -30,14 +30,14 @@ def words_for(text, pool):
     return None
 
 L = {
-    "H":  ("Grok left a hidden test panel in the finished game.", 107.45, 110.15, GB),
-    "R1": ("Grok first, nine minutes from pressing send to a finished game.", 58.25, 62.45, GA),
-    "R2": ("Second round came back clean.", 76.15, 78.10, GB),
-    "R3": ("On paper, that's impressive. And it does play.", 78.45, 81.40, GB),
-    "R5": ("Then I opened the code.", 104.90, 106.95, GB),
-    "R6": ("From the browser console, you can clear a level instantly, set your lives, speed up time.", 110.60, 115.55, GB),
-    "R7": ("That's almost certainly how its tester played through all three levels.", 115.90, 119.85, GB),
-    "R8": ("It's not evil, it's a shortcut, but it means tested didn't mean what I thought.", 120.10, 126.30, GB),
+    "H":  ("Grok left a hidden test panel in the finished game.", 0.00, 3.23, GB),
+    "R1": ("Grok first, nine minutes from pressing send to a finished game.", 3.50, 7.27, GA),
+    "R2": ("Second round came back clean.", 7.50, 9.36, GB),
+    "R3": ("On paper, that's impressive. And it does play.", 9.55, 12.53, GB),
+    "R5": ("Then I opened the code.", 12.85, 15.01, GB),
+    "R6": ("From the browser console, you can clear a level instantly, set your lives, speed up time.", 15.15, 20.53, GB),
+    "R7": ("That's almost certainly how its tester played through all three levels.", 20.75, 24.20, GB),
+    "R8": ("It's not evil, it's a shortcut, but it means tested didn't mean what I thought.", 24.40, 29.65, GB),
 }
 for k, (txt, a0, a1, pool) in L.items():
     L[k] = (txt, a0, a1, words_for(txt.replace("nine", "nine"), pool))
@@ -50,7 +50,7 @@ def add(key, video=None, still=None, cap=True):
     global t
     txt, a0, a1, al = L[key]
     dur = round(a1 - a0, 3)
-    s = {"dur": dur, "audio": [(LF, a0, 1.0)]}
+    s = {"dur": dur, "audio": [(VO, a0, 1.0), (BED, (2.0 + t) % 16, 0.10)]}
     if video: s["video"] = video
     elif still: s["still"] = still; s["push"] = 0.04
     segs.append(s); t0 = t; t += dur
@@ -136,9 +136,9 @@ tester_png(f"{TMP}/tester.png"); stamp_png(f"{TMP}/stamp.png", "USED THE CHEATS"
 # ---------------------------------------------------------------- timeline
 tH = add("H", still=f"{TMP}/panel_full.png", cap=False)
 over.append((f"{TMP}/hook.png", 0.0, 2.6))
-tR1 = add("R1", video=(LF, L["R1"][1], "crop=608:1080:656:0,scale=1080:1920"))
+tR1 = add("R1", video=(LF, 58.25, "crop=608:1080:656:0,scale=1080:1920"))
 over.append((f"{TMP}/b9.png", tR1 + 0.3, tR1 + 4.2))
-add("R2", video=(LF, L["R2"][1], f"crop=640:700:1250:230,scale=1080:-2,{PAD}"))
+add("R2", video=(LF, 76.15, f"crop=640:700:1250:230,scale=1080:-2,{PAD}"))
 add("R3", video=(LF, 84.0, f"crop=960:1080:480:0,scale=1080:1215,{PAD}"))
 tR5 = add("R5", still=f"{TMP}/panel.png")
 tR6 = add("R6", still=f"{TMP}/panel.png")

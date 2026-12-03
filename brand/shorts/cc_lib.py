@@ -127,7 +127,7 @@ def build(segments, overlays, out, tmp=None):
     ins, fc, last = ["-i", joined], [], "0:v"
     for j, (png, t0, t1) in enumerate(overlays):
         ins += ["-loop", "1", "-t", f"{total:.3f}", "-i", png]
-        fc.append(f"[{j + 1}:v]format=rgba[o{j}];[{last}][o{j}]overlay=0:0:enable='between(t,{t0:.3f},{t1:.3f})'[v{j}]")
+        fc.append(f"[{j + 1}:v]format=rgba[o{j}];[{last}][o{j}]overlay=0:0:enable='between(t,{t0:.3f},{t1 - 0.02:.3f})'[v{j}]")
         last = f"v{j}"
     fc.append(f"[{last}]format=yuv420p[vout]")
     mix = f"{tmp}/mix.mov"
