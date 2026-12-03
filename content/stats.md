@@ -65,3 +65,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - 2 Dec 19:00: Ep 1 v2 published on YouTube (r98HSU9203U), same copy/tags/playlist, related = 79 Skills. Old Ep 1 (XTz2gJ0AIbA, 3 views) set to Private. Ep 2 and Ep 3 related video now = new Ep 1. TikTok/Instagram Ep 1 left as is.
 - 2 Dec 19:30: Bit Pet long-form (QFJuC74mIQw), YouTube Analytics API 29 Nov–2 Dec (lags ~2 days: 12 of ~50 views counted): related-video link 8 views (avg 69 s, 36%), channel page 2, search 1, other 1. Overall avg 52 s (27% of 3:13), 0 subs, 1 comment. Impressions CTR not in the API: read it in Studio next desk session.
 - 2 Dec: Ep 4 & Ep 5 storyboards, Runway prompts, voice lines and upload copy drafted (Claude Doc "Bit: Bug Patrol, Ep 4 & Ep 5 storyboards").
+- 3 Dec 11:29: Ep 1 v2 (r98HSU9203U) at 4 views ~16 h after publishing.
