@@ -71,3 +71,4 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - 3 Dec Studio: Bit Pet long-form (QFJuC74mIQw) 1.1k impressions, thumbnail CTR 1.2-1.3%, 50 views, avg view 1:10, traffic 70% browse, 16% suggested (next to Roblox / Claude Code game videos), 2% search ("free opus 5.5").
 - 3 Dec 16:32: Bit Pet thumbnail A/B test started (YouTube Test & compare, thumbnail only): current '1 hour → 24 hours' vs pet_A 'I ABANDONED HIM.' vs pet_B 'HE'S STILL WAITING…'. Baseline CTR 1.2-1.3%.
 - 4 Dec 11:49: Ep 1 v2 still ~4 public views (Studio showed 6 on 3 Dec, none from the Shorts feed).
+- 4 Dec: effort ladder long-form moved to Sun 13 Dec (no Mac on 4 Dec). No long-form on Sun 6 Dec.

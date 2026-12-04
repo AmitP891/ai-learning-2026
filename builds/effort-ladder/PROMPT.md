@@ -6,11 +6,15 @@ Same prompt, four time limits: **1 minute, 10 minutes, 1 hour, overnight.** Bit 
 
 | When | What |
 | --- | --- |
-| Fri 4 Dec, 7pm | Rungs 1–3 (1 min, 10 min, 1 hour), each in a fresh Claude Code session and its own folder. Screen-record each run with a stopwatch on screen. |
-| Fri 4 Dec, ~11pm | Start rung 4 (overnight), then go to bed. |
-| Sat 5 Dec, morning | Stop rung 4. Play all four, record gameplay, score them, check the code for hidden cheats. |
-| Sat 5 Dec, evening | Voiceover (I'll write it from your scores) and edit. |
-| Sun 6 Dec, 9am | Long video goes live. Rung Shorts follow through the week. |
+Moved back a week on 4 Dec (no Mac that day), so there's time to do it properly.
+
+| When | What |
+| --- | --- |
+| Fri 11 Dec, 7pm | Rungs 1–3 (1 min, 10 min, 1 hour), each in a fresh Claude Code session and its own folder. Screen-record each run with a stopwatch on screen. |
+| Fri 11 Dec, ~11pm | Start rung 4 (overnight): `caffeinate -dis` in a second window, auto-accept on, then go to bed. |
+| Sat 12 Dec, morning | Stop rung 4. Play all four, record gameplay, score them, check the code for hidden cheats. |
+| Sat 12 Dec, evening | Voiceover (I'll write it from your scores) and edit. |
+| Sun 13 Dec, 9am | Long video goes live. Rung Shorts follow through the week. |
 
 ## Rules (keep it fair)
 
