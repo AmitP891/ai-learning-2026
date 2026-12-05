@@ -80,3 +80,6 @@ Every piece of content published during the sprint, linked to the week and code 
 | 2026-12-07 | YouTube Shorts | Can Claude make a boss fight? (https://youtube.com/shorts/oTYkvuqbrk8) |
 | 2026-12-10 | YouTube Shorts | Grok's game looked perfect until I opened the code (https://youtube.com/shorts/8OMT7tf50yc) |
 | 2026-12-14 | YouTube Shorts | I can't draw, so I described my robot to Claude (https://youtube.com/shorts/aHLQLpccRqE) |
+| 2026-12-05 | TikTok | Bit: Bug Patrol Ep 2: Swarm City v2 (https://vm.tiktok.com/ZN8xT1VnX/) |
+| 2026-12-05 | Instagram | Bit: Bug Patrol Ep 2: Swarm City v2 (https://www.instagram.com/reel/Dgk33wvzEjc/) |
+| 2026-12-05 | YouTube Shorts | Bit: Bug Patrol Ep 2: Swarm City v2 (https://youtube.com/shorts/rfJ9OxRqDkc) |

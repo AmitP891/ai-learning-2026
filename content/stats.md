@@ -89,3 +89,4 @@ Agreed 5 Dec. Pause means stop posting and leave the channel up (never delete). 
 - None hit: pause YouTube, move evenings to the gym avatar or Tricolour Pavilion.
 - Mixed: keep only the strand that worked.
 - The comic's own go/no-go is still Sun 13 Dec.
+- 5 Dec 18:00: Ep 2 v2 live on all three (YT rfJ9OxRqDkc, TikTok ZN8xT1VnX, Instagram Dgk33wvzEjc). 48h check Mon 7 Dec evening: views, avg watch time, % full watch (TikTok), stayed to watch (YT), comments, new followers.
