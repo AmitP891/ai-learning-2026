@@ -72,3 +72,20 @@ Judge on TikTok first (where the comic and the followers are), YouTube second. U
 - 3 Dec 16:32: Bit Pet thumbnail A/B test started (YouTube Test & compare, thumbnail only): current '1 hour → 24 hours' vs pet_A 'I ABANDONED HIM.' vs pet_B 'HE'S STILL WAITING…'. Baseline CTR 1.2-1.3%.
 - 4 Dec 11:49: Ep 1 v2 still ~4 public views (Studio showed 6 on 3 Dec, none from the Shorts feed).
 - 4 Dec: effort ladder long-form moved to Sun 13 Dec (no Mac on 4 Dec). No long-form on Sun 6 Dec.
+
+## YouTube keep / pause decision: Sun 20 Dec 2026
+
+Agreed 5 Dec. Pause means stop posting and leave the channel up (never delete). Fill in as numbers arrive.
+
+| Test | Keep going if… | Result | Hit? |
+| --- | --- | --- | --- |
+| Comic Ep 2 (5 Dec) and Ep 3 (12 Dec) | Over 50% "stayed to watch" (Ep 1 v2: 0%) | | |
+| "Can Claude…?" Shorts (7, 10, 14 Dec) | At least one over 1,000 views from the Shorts feed | | |
+| Effort ladder long-form (13 Dec) | Thumbnail CTR at least 4% (channel average 2.4%) | | |
+| Bit Pet thumbnail test (started 3 Dec) | A new thumbnail beats 1.3% CTR | | |
+| Subscribers, 6–20 Dec | +25 | | |
+
+- Most hit: keep going, double down on what worked.
+- None hit: pause YouTube, move evenings to the gym avatar or Tricolour Pavilion.
+- Mixed: keep only the strand that worked.
+- The comic's own go/no-go is still Sun 13 Dec.
