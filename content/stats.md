@@ -91,3 +91,4 @@ Agreed 5 Dec. Pause means stop posting and leave the channel up (never delete). 
 - The comic's own go/no-go is still Sun 13 Dec.
 - 5 Dec 18:00: Ep 2 v2 live on all three (YT rfJ9OxRqDkc, TikTok ZN8xT1VnX, Instagram Dgk33wvzEjc). 48h check Mon 7 Dec evening: views, avg watch time, % full watch (TikTok), stayed to watch (YT), comments, new followers.
 - 5 Dec 18:53 (~1h): Ep 2 v2 TikTok 17 views, avg watch 1.9s, 0% full, most stopped at 0:01, 0 followers (Ep 1: 2.0s). Decision: hold Runway top-up for Ep 4/5 until Monday's 48h number.
+- 6 Dec 07:51 (~14h): Ep 2 v2 YouTube ~1 view, TikTok 89, Instagram 25 (Ep 1 at 48h: TikTok 151, IG 67, YT 3).
